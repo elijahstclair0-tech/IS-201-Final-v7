@@ -1,0 +1,44 @@
+ body {
+            font-family: Arial, helvetica, sans-serif;
+            font-size: 15px;
+            color: #555555;
+            background-color: #2228d333;
+        }
+
+     li {
+        
+        font-size: 14px;
+        font-style: italic;
+        font-weight: normal;
+     }
+
+        a {
+            color: maroon;
+            text-decoration: none;
+        
+        }
+a:hover { 
+    text-decoration: underline;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+        .resumeheading {
+            font-weight: bolder;
+            font-style: normal;
+        }
+        .justify {
+            text-align: justify;
+        }
+
+        .Backroundimage {
+            background-image: url('../Images/backround.avif');
+           
+        }
+
+
+      
+
+
+        
